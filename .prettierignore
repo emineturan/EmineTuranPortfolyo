@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.sites-runtime/
+package-lock.json
+*.zip
+*.tar.gz
+public/projects/
+public/social.png

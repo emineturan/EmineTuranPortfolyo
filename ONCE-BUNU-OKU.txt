@@ -1,0 +1,24 @@
+EMİNE TURAN — v7 / OKUNABİLİR KAYNAKLAR
+
+1. Önce DUZENLEME_REHBERI.md dosyasını VS Code'da açın.
+   Markdown önizlemesi için Ctrl+Shift+V kullanabilirsiniz.
+2. İçerikleri src/data/ dosyalarında düzenleyin.
+3. Gerçek görsel ve belgeleri public/ altına koyun.
+4. İlk kurulum: npm install
+5. Geliştirme: npm run dev
+6. Biçimlendirme: npm run format
+7. Derleme: npm run build
+
+ONIZLEME.html yalnızca hızlı görüntüleme içindir; sıkıştırılmış kodunu düzenlemeyin.
+Bu dosya kaynak değişince kendiliğinden güncellenmez. Güncel içerik için npm run dev kullanın.
+dist/ otomatik üretilir; kaynak kod değildir ve bu ZIP'te bulunması gerekmez.
+node_modules/ npm install ile kurulur; ZIP'e konulmaz.
+
+Sertifikalar: public/certificates/ + src/data/certificates.ts
+Türkçe açıklama: description
+İngilizce açıklama: en.description
+TEKNOFEST: public/projects/teknofest/ + src/data/teknofest.ts / ilgili photos dizisi
+
+Çalışan v6 kaynak sürümü korunmuştur.
+Bu güncelleme canlıya yayımlanmamıştır.
+Kaynak commit: cbed2d387cdec30e848076fb1c331d4769729272

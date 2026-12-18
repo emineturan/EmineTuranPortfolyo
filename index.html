@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      name="theme-color"
+      content="#f6f4ef"
+    />
+    <title>Emine Turan — Yazılım Mühendisi</title>
+    <meta
+      name="description"
+      content="Emine Turan’ın yazılım mühendisliği portfolyosu. Yapay zekâ, görüntü işleme, simülasyon ve web/mobil projelerini keşfedin."
+    />
+    <meta
+      property="og:title"
+      content="Emine Turan — Yazılım Mühendisi"
+    />
+    <meta
+      property="og:description"
+      content="Kodla düşün. Etki yarat. Yapay zekâ, simülasyon ve kullanıcıya dokunan yazılım çalışmaları."
+    />
+    <meta
+      property="og:type"
+      content="website"
+    />
+    <meta
+      property="og:locale"
+      content="tr_TR"
+    />
+    <meta
+      property="og:image"
+      content="https://emine-turan-engineering.brightfinch5.chatgpt.site/social.png"
+    />
+    <meta
+      name="twitter:card"
+      content="summary_large_image"
+    />
+    <link
+      rel="canonical"
+      href="https://emine-turan-engineering.brightfinch5.chatgpt.site/"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg"
+    />
+    <script>
+      (() => {
+        try {
+          const stored = localStorage.getItem('emine.theme');
+          const theme =
+            stored === 'dark' || stored === 'light'
+              ? stored
+              : matchMedia('(prefers-color-scheme:dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.lang =
+            localStorage.getItem('emine.language') === 'en' ? 'en' : 'tr';
+          const icon = document.querySelector('link[rel="icon"]');
+          if (icon)
+            icon.href = theme === 'dark' ? '/favicon-dark.svg' : '/favicon-light.svg';
+        } catch {
+          document.documentElement.dataset.theme = matchMedia(
+            '(prefers-color-scheme:dark)',
+          ).matches
+            ? 'dark'
+            : 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script
+      type="module"
+      src="/src/main.tsx"
+    ></script>
+  </body>
+</html>

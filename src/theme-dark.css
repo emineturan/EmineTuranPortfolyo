@@ -1,0 +1,416 @@
+:root[data-theme='dark'] {
+  --bg: #191e29;
+  --surface: #222936;
+  --text: #f3eee5;
+  --muted: #b8c2cf;
+  --blue: #a6bcff;
+  --line: #ffffff1c;
+  --amber: #c8b6a5;
+}
+[data-theme='dark'] body,
+[data-theme='dark'] .header {
+  background: var(--bg);
+}
+[data-theme='dark'] .header {
+  border-color: #ffffff18;
+}
+[data-theme='dark'] .desktop-nav {
+  color: #c2cada;
+}
+[data-theme='dark'] .header-contact {
+  border-color: #8595ba;
+}
+[data-theme='dark'] .mobile-nav:not([hidden]) {
+  background: #242d3d;
+  border-color: #8798bc;
+}
+[data-theme='dark'] .mobile-nav .mobile-email {
+  color: #c0ceff;
+}
+[data-theme='dark'] .primary {
+  background: #a6bcff;
+  border-color: #a6bcff;
+  color: #1c2540;
+}
+[data-theme='dark'] .primary:hover {
+  background: #c1d0ff;
+}
+[data-theme='dark'] .secondary {
+  background: #293346;
+  border-color: #7d8caf;
+  color: #e8edfa;
+}
+[data-theme='dark'] .secondary:hover {
+  background: #35425d;
+}
+[data-theme='dark'] .text-link:hover,
+[data-theme='dark'] .project-cta:hover,
+[data-theme='dark'] .project-link:hover .project-cta {
+  color: #c8d7ff;
+}
+[data-theme='dark'] .hero h1 span,
+[data-theme='dark'] .index-intro h1 span,
+[data-theme='dark'] .contact h2 span {
+  color: #b1c4fb;
+}
+[data-theme='dark'] .hero-role {
+  color: #bec8d6;
+}
+[data-theme='dark'] .hero .eyebrow,
+[data-theme='dark'] .eyebrow {
+  color: #a8bfff;
+}
+[data-theme='dark'] .hero-bio,
+[data-theme='dark'] .hero-intro {
+  color: #b7c3d1;
+}
+[data-theme='dark'] .scene:before {
+  background: radial-gradient(ellipse, #728bd214, transparent 68%);
+}
+[data-theme='dark'] .scene-coordinate,
+[data-theme='dark'] .scene-caption {
+  color: #b2c2df;
+}
+[data-theme='dark'] .project-tile,
+[data-theme='dark'] .featured-real {
+  background: #222936;
+}
+[data-theme='dark'] .project-link:hover {
+  background: #2a3446;
+}
+[data-theme='dark'] .tile-copy p {
+  color: #bcc6d5;
+}
+[data-theme='dark'] .experience-strong {
+  background: #242c39;
+}
+[data-theme='dark'] .experience-card {
+  background: #1d2633;
+}
+[data-theme='dark'] .experience-featured {
+  background: #29364a;
+  border-color: #859cca6b;
+}
+[data-theme='dark'] .experience-featured:before {
+  background: #a6bcff;
+}
+[data-theme='dark'] .experience-kind {
+  color: #c2cff1;
+  border-color: #a2b3dd4d;
+}
+[data-theme='dark'] .experience-field {
+  color: #b0c1e5;
+}
+[data-theme='dark'] .experience-role {
+  color: #d1d9e7;
+}
+[data-theme='dark'] .experience-card li {
+  color: #bdc8d8;
+}
+[data-theme='dark'] .experience-card li::marker {
+  color: #9fb6ee;
+}
+[data-theme='dark'] .experience-date {
+  color: #c9bcb0;
+}
+[data-theme='dark'] .experience-card small {
+  color: #b9c4d4;
+}
+[data-theme='dark'] .tags span,
+[data-theme='dark'] .experience-card .tags span {
+  color: #c6d3eb;
+  border-color: #ffffff25;
+}
+[data-theme='dark'] .skill-number {
+  color: #adbfdf;
+}
+[data-theme='dark'] .skill-grid p,
+[data-theme='dark'] .skills-note {
+  color: #bac6d6;
+}
+[data-theme='dark'] .experience-skills {
+  background: #1f2a39;
+}
+[data-theme='dark'] .experience-skills summary {
+  color: #d4dff6;
+}
+[data-theme='dark'] .education {
+  background: #242e3e;
+}
+[data-theme='dark'] .grade {
+  color: #cbbdb0;
+}
+[data-theme='dark'] .email {
+  border-color: #8191b6;
+}
+[data-theme='dark'] .contact-side .small,
+[data-theme='dark'] .footer > span {
+  color: #b4c1d4;
+}
+[data-theme='dark'] .reported-metrics {
+  background: #293448;
+  border-color: #899fc166;
+}
+[data-theme='dark'] .reported-metrics > span {
+  color: #bdcff3;
+}
+[data-theme='dark'] .reported-metrics dt {
+  color: #bdcadd;
+}
+[data-theme='dark'] .reported-metrics dd {
+  color: #e9edf6;
+}
+[data-theme='dark'] .status-note {
+  border-color: #8fa7d9;
+}
+[data-theme='dark'] .project-filters button {
+  background: #293245;
+  color: #ccd8ed;
+  border-color: #ffffff25;
+}
+[data-theme='dark'] .project-filters button span {
+  color: #b5c9ec;
+}
+[data-theme='dark'] .project-filters button[aria-pressed='true'] {
+  background: #a6bcff;
+  color: #1c2540;
+  border-color: #a6bcff;
+}
+[data-theme='dark'] .project-filters button[aria-pressed='true'] span {
+  color: #2c3e67;
+}
+[data-theme='dark'] .academic-title,
+[data-theme='dark'] .category,
+[data-theme='dark'] .filter-count {
+  color: #b4c4dd;
+}
+[data-theme='dark'] .project-gallery figcaption,
+[data-theme='dark'] .project-media > figcaption {
+  color: #bbc7d9;
+}
+[data-theme='dark'] .project-gallery figcaption a,
+[data-theme='dark'] .case-study aside a:hover {
+  color: #bdceff;
+}
+[data-theme='dark'] .image-note {
+  color: #d0c1b2;
+}
+[data-theme='dark'] .pending-visual {
+  background: #272e3a;
+}
+[data-theme='dark'] .pending-visual strong {
+  color: #d8dbe1;
+}
+[data-theme='dark'] .pending-visual > span,
+[data-theme='dark'] .pending-visual > p {
+  color: #b8b8bc;
+}
+[data-theme='dark'] .pending-visual strong > span {
+  color: #a0abc1;
+}
+[data-theme='dark'] a:focus-visible,
+[data-theme='dark'] button:focus-visible,
+[data-theme='dark'] summary:focus-visible,
+[data-theme='dark'] .gallery-track:focus-visible {
+  outline: 2px solid #b0c6ff;
+  outline-offset: 4px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --panel: #222936;
+  --panel-soft: #293448;
+  --accent-soft: #2c3b59;
+  --shadow: 0 8px 28px #00000018;
+}
+[data-theme='dark'] p {
+  color: var(--muted);
+}
+[data-theme='dark'] .brand,
+[data-theme='dark'] .menu-toggle {
+  color: #f3eee5;
+}
+[data-theme='dark'] .header {
+  box-shadow: none;
+}
+[data-theme='dark'] .text-link,
+[data-theme='dark'] .project-cta {
+  color: #b7cbff;
+}
+[data-theme='dark'] .project-media,
+[data-theme='dark'] .certificate-card {
+  background: #222936;
+}
+[data-theme='dark'] .media-frame {
+  background: #1f2531;
+}
+[data-theme='dark'] .media-error {
+  color: #d9dde6;
+  background: #202734;
+  border-color: #758bb44d;
+}
+[data-theme='dark'] .media-error small {
+  color: #b7c3d3;
+}
+[data-theme='dark'] .photo-gallery,
+[data-theme='dark'] .teknofest-galleries {
+  background: #202734;
+}
+[data-theme='dark'] .gallery-caption {
+  color: #b8c5d6;
+}
+[data-theme='dark'] .gallery-controls {
+  background: #222b3b;
+  border-color: #ffffff18;
+}
+[data-theme='dark'] .gallery-controls > span {
+  color: #dce5f9;
+}
+[data-theme='dark'] .gallery-controls > p {
+  color: #b0bfd3;
+}
+[data-theme='dark'] .gallery-controls button {
+  border-color: #8d9bc766;
+  background: #2a344b;
+  color: #cfddff;
+}
+[data-theme='dark'] .gallery-controls button:hover:enabled {
+  background: #38476a;
+  border-color: #a2b5ed;
+  color: #eef2ff;
+}
+[data-theme='dark'] .gallery-project-tabs {
+  border-color: #ffffff1b;
+}
+[data-theme='dark'] .gallery-project-tabs button {
+  background: #222b3b;
+  color: #b8c6dc;
+  border-color: #ffffff16;
+}
+[data-theme='dark'] .gallery-project-tabs button span {
+  color: #adbad0;
+}
+[data-theme='dark'] .gallery-project-tabs button[aria-selected='true'] {
+  background: #344365;
+  color: #eff2fb;
+  box-shadow: inset 0 -2px #9fb9ff;
+}
+[data-theme='dark'] .gallery-project-tabs button[aria-selected='true'] span {
+  color: #c8d7f5;
+}
+[data-theme='dark'] .gallery-project-tabs button:hover {
+  background: #2c3852;
+}
+[data-theme='dark'] .back-link,
+[data-theme='dark'] .detail-meta span {
+  color: #b8cbec;
+}
+[data-theme='dark'] .detail-summary,
+[data-theme='dark'] .detail-meta p {
+  color: #b8c2cf;
+}
+[data-theme='dark'] .case-study aside a {
+  color: #b0c2dd;
+}
+[data-theme='dark'] .approach-steps li {
+  background: #222d40;
+  border-color: #ffffff1f;
+  color: #c7d6f3;
+}
+[data-theme='dark'] .approach-steps li span {
+  color: #a3b8e2;
+}
+[data-theme='dark'] .project-media > figcaption,
+[data-theme='dark'] .project-gallery figcaption {
+  color: #bdc9dc;
+}
+[data-theme='dark'] .detail-media > figcaption a {
+  color: #bdceff;
+}
+[data-theme='dark'] .section-heading-line > p,
+[data-theme='dark'] .research-item p {
+  color: #b8c2cf;
+}
+[data-theme='dark'] .experience-featured .experience-kind {
+  background: #2a3750;
+  color: #c2cff1;
+  border-color: #7d94ba66;
+}
+[data-theme='dark'] .skill-grid article,
+[data-theme='dark'] .research-item,
+[data-theme='dark'] .featured-copy,
+[data-theme='dark'] .projects,
+[data-theme='dark'] .contact,
+[data-theme='dark'] .footer,
+[data-theme='dark'] .case-content article,
+[data-theme='dark'] .next-project > a {
+  border-color: #ffffff1e;
+}
+[data-theme='dark'] .footer p,
+[data-theme='dark'] .footer > a:last-child,
+[data-theme='dark'] .section-label {
+  color: #b2c3dd;
+}
+[data-theme='dark'] .concept-label {
+  color: #b3c5de;
+}
+[data-theme='dark'] .project-visual,
+[data-theme='dark'] .detail-visual .project-visual {
+  background: #1d2a3c;
+}
+[data-theme='dark'] .contact-side > p {
+  color: #b8c2cf;
+}
+[data-theme='dark'] .email {
+  color: #bdd0ff;
+}
+[data-theme='dark'] .grade span {
+  color: #b2bed0;
+}
+[data-theme='dark'] ::selection {
+  background: #3b527d;
+  color: #fff;
+}
+/* Açık tema etkileşim renklerinin koyu yüzeylere taşmasını önleyen kurallar. */
+[data-theme='dark'] .mobile-nav a,
+[data-theme='dark'] .header-contact {
+  color: #c2d0ea;
+}
+[data-theme='dark'] .mobile-nav a:hover,
+[data-theme='dark'] .desktop-nav a:hover,
+[data-theme='dark'] .tile-copy h3 a:hover,
+[data-theme='dark'] .research-item:hover h3 {
+  color: #cfddff;
+}
+[data-theme='dark'] .primary:hover {
+  color: #1c2540;
+  border-color: #c1d0ff;
+}
+[data-theme='dark'] .secondary:hover {
+  color: #e8edfa;
+  border-color: #a3b3d6;
+}
+[data-theme='dark'] .secondary > span {
+  color: #cfbca8;
+}
+[data-theme='dark'] .tags span,
+[data-theme='dark'] .experience-card .tags span {
+  background: #293448;
+}
+[data-theme='dark'] .experience-kind {
+  background: #27344a;
+}
+[data-theme='dark'] .tile-top .eyebrow,
+[data-theme='dark'] .case-study aside .eyebrow,
+[data-theme='dark'] .status-note > span {
+  color: #b5caff;
+}
+[data-theme='dark'] .projects-bottom p {
+  color: #bbc7da;
+}
+[data-theme='dark'] .project-filters button:hover {
+  background: #35425c;
+}
+[data-theme='dark'] .project-filters button[aria-pressed='true']:hover {
+  background: #bfd0ff;
+}

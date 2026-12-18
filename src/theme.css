@@ -1,0 +1,476 @@
+/* Açık taş zemin, sıcak beyaz yüzeyler ve kontrollü safir vurgu renkleri. */
+:root {
+  --bg: #f6f4ef;
+  --surface: #fffefd;
+  --text: #262d36;
+  --muted: #566271;
+  --blue: #3158a4;
+  --line: #26344a22;
+  --amber: #94735e;
+  color-scheme: light;
+}
+*,
+*:before,
+*:after {
+  border-color: var(--line);
+}
+body,
+.header {
+  background: var(--bg);
+  color: var(--text);
+}
+p {
+  color: var(--muted);
+}
+::selection {
+  background: #dbe4f7;
+  color: #243f75;
+}
+.header {
+  border-bottom-color: #cdd3dd;
+  box-shadow: 0 3px 18px #27344905;
+}
+.brand {
+  color: #28313c;
+}
+.brand span {
+  color: #3158a4;
+}
+.desktop-nav {
+  color: #44546c;
+}
+.desktop-nav a:hover {
+  color: #244b92;
+}
+.header-contact {
+  color: #304e82;
+  border-color: #9aabc6;
+}
+.mobile-nav:not([hidden]) {
+  background: #fbfaf7;
+  border-color: #c4cede;
+  box-shadow: 0 12px 22px #2a3b5910;
+}
+.mobile-nav a {
+  color: #354865;
+}
+.mobile-nav a:hover,
+.mobile-nav .mobile-email {
+  color: #2e559f;
+}
+.menu-toggle {
+  color: #354154;
+}
+.skip {
+  background: #294d91;
+  color: #fff;
+}
+.primary {
+  background: #365b9b;
+  border-color: #365b9b;
+  color: #fff;
+}
+.primary:hover {
+  background: #284b89;
+  border-color: #284b89;
+  color: #fff;
+}
+.secondary {
+  background: #fbfcfe;
+  border-color: #a8b8d2;
+  color: #31518b;
+}
+.secondary:hover {
+  background: #eaf0fb;
+  border-color: #829aca;
+  color: #284d91;
+}
+.text-link,
+.project-cta {
+  color: #31538e;
+}
+.text-link:hover,
+.project-cta:hover,
+.project-link:hover .project-cta {
+  color: #173b7b;
+}
+.hero h1 span,
+.index-intro h1 span,
+.contact h2 span {
+  color: #446498;
+}
+.hero-role {
+  color: #535f6e;
+}
+.hero .eyebrow,
+.eyebrow {
+  color: #365992;
+}
+.hero-bio,
+.hero-intro {
+  color: #556272;
+}
+.status-dot {
+  background: #a17f63;
+}
+.scene:before {
+  background: radial-gradient(ellipse, #64799d12, transparent 66%);
+}
+.scene-coordinate,
+.scene-caption {
+  color: #566b88;
+}
+.scene-cross {
+  color: #8998b1;
+}
+.project-tile,
+.featured-real {
+  background: #fffefd;
+  border-color: #cfd5df;
+  box-shadow: 0 8px 26px #24375007;
+}
+.project-link:hover {
+  background: #fbfcff;
+  box-shadow: 0 10px 30px #2437500c;
+}
+.tile-copy p {
+  color: #566271;
+}
+.tile-copy h3 a:hover {
+  color: #305797;
+}
+.tile-top .eyebrow {
+  color: #506789;
+}
+.category {
+  color: #596c87;
+}
+.featured-copy {
+  border-color: #d0d7e2;
+}
+.tags span {
+  background: #f1f4f8;
+  color: #415a7a;
+  border-color: #d8e0ea;
+}
+.project-media {
+  background: #fffefd;
+}
+.project-media > figcaption,
+.project-gallery figcaption {
+  color: #586777;
+}
+.media-frame {
+  background: #edf0f4;
+}
+.featured-real .project-media {
+  border-color: #d6dce5;
+}
+.detail-visual .project-media {
+  border-color: #d0d8e4;
+  box-shadow: 0 6px 25px #293e5808;
+}
+.detail-media > figcaption a,
+.project-gallery figcaption a {
+  color: #3157a2;
+}
+.media-error {
+  color: #39475d;
+  background: #eef1f6;
+  border-color: #c2cde0;
+}
+.media-error small {
+  color: #586a85;
+}
+.project-visual {
+  background: radial-gradient(ellipse at 45% 40%, #dfe6f0, transparent 75%);
+}
+.detail-visual .project-visual {
+  background-color: #eef1f6;
+  border-color: #d3dbe7;
+}
+.concept-label {
+  color: #536782;
+}
+.pending-visual {
+  background: #eeece5;
+}
+.pending-visual strong {
+  color: #3d4652;
+}
+.pending-visual > span,
+.pending-visual > p {
+  color: #626979;
+}
+.pending-visual strong > span {
+  color: #7184a3;
+}
+.projects-bottom p {
+  color: #637287;
+}
+.secondary > span {
+  color: #826b59;
+}
+.experience-strong {
+  background: #edeff2;
+  border-color: #d0d7df;
+}
+.experience-card {
+  background: #fafbf9;
+  border-color: #d2dae3;
+  box-shadow: 0 5px 20px #28395105;
+}
+.experience-featured {
+  background: #f5f8fc;
+  border-color: #acbdd7;
+  box-shadow: 0 10px 28px #2b416b06;
+}
+.experience-featured:before {
+  background: #5375b3;
+}
+.experience-kind,
+.experience-featured .experience-kind {
+  color: #3f5d8d;
+  border-color: #bfccdf;
+  background: #ecf1f8;
+}
+.experience-field {
+  color: #566c8c;
+}
+.experience-role {
+  color: #424f62;
+}
+.experience-card li {
+  color: #505f70;
+}
+.experience-card li::marker {
+  color: #6482b7;
+}
+.experience-date {
+  color: #786658;
+}
+.experience-card small {
+  color: #5e6f82;
+}
+.experience-card .tags span {
+  color: #486184;
+  background: #eaf0f7;
+  border-color: #d0dce9;
+}
+.experience-skills {
+  background: #f8fafc;
+  border-color: #d1d9e4;
+}
+.experience-skills summary {
+  color: #3d5b89;
+}
+.skill-number {
+  color: #577097;
+}
+.skill-grid p,
+.skills-note {
+  color: #586878;
+}
+.skill-grid article {
+  border-color: #d1dbe7;
+}
+.education {
+  background: #f0f1ef;
+  border-color: #d1d7df;
+}
+.grade {
+  color: #756352;
+}
+.grade span {
+  color: #616e80;
+}
+.research-item {
+  border-color: #ced6e1;
+}
+.research-item:hover h3 {
+  color: #315aa0;
+}
+.back-link {
+  color: #3a5e99;
+}
+.detail-summary {
+  color: #566576;
+}
+.academic-title,
+.filter-count {
+  color: #536884;
+}
+.detail-meta span {
+  color: #4c6790;
+}
+.detail-meta p {
+  color: #566577;
+}
+.case-study aside .eyebrow {
+  color: #4a6792;
+}
+.case-study aside a {
+  color: #5b6c85;
+}
+.case-study aside a:hover {
+  color: #244d92;
+}
+.approach-steps li {
+  background: #f1f4f8;
+  border-color: #cdd8e6;
+  color: #3d557a;
+}
+.approach-steps li span {
+  color: #5c759e;
+}
+.status-note {
+  border-color: #6e8ac0;
+}
+.status-note > span {
+  color: #3c5d94;
+}
+.reported-metrics {
+  background: #edf2f9;
+  border-color: #b6c7e0;
+}
+.reported-metrics > span {
+  color: #365994;
+}
+.reported-metrics dt {
+  color: #596b87;
+}
+.reported-metrics dd {
+  color: #2a406a;
+}
+.image-note {
+  color: #7d634c;
+}
+.project-filters button {
+  background: #fbfcfe;
+  color: #3f577c;
+  border-color: #c9d4e5;
+}
+.project-filters button span {
+  color: #5a7197;
+}
+.project-filters button:hover {
+  background: #edf2fb;
+}
+.project-filters button[aria-pressed='true'] {
+  background: #365b9b;
+  border-color: #365b9b;
+  color: #fff;
+}
+.project-filters button[aria-pressed='true'] span {
+  color: #e4ecfc;
+}
+.photo-gallery,
+.teknofest-galleries {
+  background: #f6f7fa;
+}
+.gallery-caption {
+  color: #566882;
+}
+.gallery-controls {
+  border-color: #d4dce8;
+  background: #f9fafc;
+}
+.gallery-controls > span {
+  color: #3a527c;
+}
+.gallery-controls > p {
+  color: #5c6e8a;
+}
+.gallery-controls button {
+  border-color: #b6c5df;
+  background: #fff;
+  color: #31559e;
+}
+.gallery-controls button:hover:enabled {
+  background: #e9f0fc;
+  border-color: #7f99c6;
+  color: #264c92;
+}
+.gallery-project-tabs {
+  border-color: #ccd7e8;
+}
+.gallery-project-tabs button {
+  background: #f0f3f8;
+  color: #4d6285;
+  border-color: #d4dce7;
+}
+.gallery-project-tabs button span {
+  color: #5e7190;
+}
+.gallery-project-tabs button[aria-selected='true'] {
+  background: #e0e8f7;
+  color: #2c477a;
+  box-shadow: inset 0 -2px #446cae;
+}
+.gallery-project-tabs button[aria-selected='true'] span {
+  color: #4d6590;
+}
+.gallery-project-tabs button:hover {
+  background: #e6edf9;
+}
+.contact-side > p {
+  color: #576676;
+}
+.email {
+  color: #35568e;
+  border-color: #93a8ca;
+}
+.contact-side .small,
+.footer > span {
+  color: #65758b;
+}
+.footer p {
+  color: #626f80;
+}
+.footer > a:last-child {
+  color: #4c6490;
+}
+.about h2 span {
+  color: #657998;
+}
+.about-body .about-lead {
+  color: #3c495d;
+}
+.about-signature span {
+  color: #5f7394;
+}
+.timeline-date {
+  color: #667994;
+}
+.timeline-role p {
+  color: #5c6b7e;
+}
+.section-label {
+  color: #526a90;
+}
+.hero-bottom,
+.hero-experience {
+  color: #536987;
+}
+.hero-experience span {
+  color: #63738d;
+}
+.skills-note,
+.contact,
+.footer,
+.projects,
+.case-content article,
+.next-project > a {
+  border-color: #cdd5df;
+}
+.section-heading-line > p,
+.research-item p {
+  color: #586777;
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+.gallery-track:focus-visible {
+  outline: 2px solid #315baa;
+  outline-offset: 4px;
+}
